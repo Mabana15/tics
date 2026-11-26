@@ -1,0 +1,6 @@
+{
+  "name": "TIXO — Smart Campus & Lab Resource Issue Tracker",
+  "description": "AI-assisted campus issue reporting, technician assignment, and resolution tracking platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
